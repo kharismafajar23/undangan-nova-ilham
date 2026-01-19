@@ -117,7 +117,7 @@ input:focus {
 
 .hero {
   background: linear-gradient(rgba(217, 217, 217, 0), rgba(115, 115, 115, 1)),
-    center / cover no-repeat url("../images/placeholder-image-landscape.png");
+    top / cover no-repeat url("../images/hero-bg.webp");
 }
 
 .hero_container {
@@ -155,7 +155,8 @@ input:focus {
   border-radius: 8px;
   margin-bottom: 20px;
   height: 200px;
-  width: auto;
+  width: 100%;
+  object-fit: cover;
 }
 
 .popup_title {
@@ -342,6 +343,14 @@ input:focus {
   margin-bottom: 17px;
 }
 
+.mempelai_img.pria {
+  object-position: left;
+}
+
+.mempelai_img.wanita {
+  object-position: right;
+}
+
 .mempelai_accent {
   font-size: 3rem;
   font-family: var(--great-font);
@@ -515,6 +524,9 @@ input:focus {
 
 .closing_img {
   width: 125px;
+  height: 125px;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .closing_imgs {
